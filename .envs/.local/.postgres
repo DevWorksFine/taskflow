@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=taskflow
+POSTGRES_USER=jAuzFokQWvSwUnOhZWIsjrJsTQaGdIig
+POSTGRES_PASSWORD=9f3qA7lZQJJj7QSDLqmjO1Drn9BK7QCxiEsS3cKQHyvUls9YKhyOpTvSe2gMCKeE
